@@ -1,0 +1,6 @@
+{
+  "name": "EcoSchool Monitor — Tự đánh giá Thói quen & Rủi ro Học đường Xanh",
+  "description": "Công cụ tự đánh giá thói quen sinh hoạt hàng ngày, đo lường mức độ rủi ro sức khỏe và môi trường học đường dựa trên dữ liệu nghiên cứu khoa học và quy định tại Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
